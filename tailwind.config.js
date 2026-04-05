@@ -6,22 +6,39 @@ module.exports = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        outfit: ['Outfit', 'sans-serif'],
+        inter: ['Inter', 'sans-serif'],
+      },
       colors: {
-        cyber: {
-          black: '#0b0c10',
-          dark: '#1f2833',
-          neonCyan: '#66fcf1',
-          neonBlue: '#45a29e',
-          neonPink: '#ff007f'
+        glass: {
+          100: 'rgba(255, 255, 255, 0.05)',
+          200: 'rgba(255, 255, 255, 0.1)',
         }
       },
-      fontFamily: {
-        orbitron: ['Orbitron', 'sans-serif'],
-        rajdhani: ['Rajdhani', 'sans-serif'],
+      animation: {
+        'blob': "blob 7s infinite",
+        'float': "float 6s ease-in-out infinite",
       },
-      boxShadow: {
-        'cyber-cyan': '0 0 10px #66fcf1, 0 0 20px #66fcf1',
-        'cyber-pink': '0 0 10px #ff007f, 0 0 20px #ff007f',
+      keyframes: {
+        blob: {
+          "0%": {
+            transform: "translate(0px, 0px) scale(1)",
+          },
+          "33%": {
+            transform: "translate(30px, -50px) scale(1.1)",
+          },
+          "66%": {
+            transform: "translate(-20px, 20px) scale(0.9)",
+          },
+          "100%": {
+            transform: "translate(0px, 0px) scale(1)",
+          },
+        },
+        float: {
+          "0%, 100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(-10px)" },
+        }
       }
     },
   },

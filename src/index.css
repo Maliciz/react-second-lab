@@ -1,13 +1,13 @@
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 body {
   margin: 0;
-  font-family: 'Rajdhani', sans-serif;
-  background-color: #0b0c10;
-  color: #66fcf1;
+  font-family: 'Inter', sans-serif;
+  background-color: #0f172a; /* Slate 900 */
+  color: #f8fafc; /* Slate 50 */
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -17,16 +17,22 @@ code {
     monospace;
 }
 
-/* Custom Webkit Scrollbar for Cyberpunk feel */
+/* Custom Webkit Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #0b0c10; 
+  background: #0f172a; 
 }
 ::-webkit-scrollbar-thumb {
-  background: #45a29e; 
+  background: #334155; 
+  border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #66fcf1; 
+  background: #475569; 
+}
+
+/* Base override for mui popups if needed */
+.MuiPaper-root {
+  background-color: transparent !important;
 }
